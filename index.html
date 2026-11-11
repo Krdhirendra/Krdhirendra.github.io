@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Dhirendra Kumar · Product and AI</title>
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@400;500;600&family=Yellowtail&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#fff;--fg:#0b0b0f;--card:#f5f5f8;--line:#e6e6ec;--muted:#62626e;--y:#FFEE00;--ink:#08080c;
 box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -120,9 +120,109 @@ footer{padding:28px 8px 40px;color:var(--muted);font-size:.85rem;text-align:cent
 .glass,.who{position:relative;left:auto;right:auto;bottom:auto;margin-top:22px}.glass{gap:14px}.glass div.n{padding-left:14px}
 .grid,.grid.two{grid-template-columns:1fr}.card{min-height:380px}
 .dh{padding:18px 20px 28px}.dlogo{display:none}.stats3{grid-template-columns:1fr}.blk{padding:22px 20px}.cta{padding:40px 20px}}
-@media(min-width:1280px){.grid:not(.two){grid-template-columns:repeat(3,1fr)}}
+
 @media(max-width:900px){html,body{overflow-x:hidden}.hero>*{min-width:0;max-width:100%}.hcontent{width:100%}.hero h1{font-size:min(2.5rem,9vw);overflow-wrap:break-word}.navr .pill:not(.y){display:none}.navr .pill{padding:9px 16px}.glass{display:grid;grid-template-columns:repeat(3,1fr);gap:12px 0;width:100%}.glass strong{grid-column:1/-1;max-width:none}.glass div.n{padding:0 6px}.glass div.n:nth-of-type(1){border-left:0;padding-left:0}.glass .n b{font-size:1.8rem}.glass .n span{font-size:.7rem;display:block;line-height:1.25}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card{transition:none}}
+
+/* ===== theme: soft light, serif headlines, bracket tags ===== */
+:root,:root:not([data-theme="light"]),:root[data-theme="dark"]{--bg:#f4f4f4;--fg:#111;--card:#fff;--line:#e6e6e6;--muted:#7a7a7a;--y:#fff;--ink:#111;--serif:"Instrument Serif","Times New Roman",serif}
+body{font-family:"Inter",system-ui,sans-serif;font-size:15px;background:var(--bg);color:var(--fg)}
+h1,h2,h3,.bb,.logo{font-family:var(--serif);letter-spacing:0;line-height:1.05}
+.logo{font-size:1.7rem}
+mark{background:linear-gradient(90deg,#e4e4e4,transparent);color:inherit;padding:0 .18em;border-radius:8px;opacity:.9}
+.hero{background:radial-gradient(circle at 22% 26%,#ffdf9a 0,#ffdf9a00 16%),radial-gradient(120% 100% at 15% 10%,#6fa7d8 0,#34649f 48%,#17335f 85%),#17335f;border-radius:0 0 28px 28px}
+.hero::before{inset:auto 0 0 0;height:40%;background:radial-gradient(ellipse at 20% 100%,#2f7a4a,transparent 60%),radial-gradient(ellipse at 85% 100%,#c9702a,transparent 50%);opacity:.7;-webkit-mask-image:linear-gradient(transparent,#000 50%);mask-image:linear-gradient(transparent,#000 50%)}
+.pillnav{background:rgba(255,255,255,.22);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-color:rgba(255,255,255,.4)}
+.pill{border-color:rgba(255,255,255,.55);font-size:.8rem}
+.pill.y,.circ{background:#fff;border-color:#fff;color:#111}.pill.y:hover{background:#eee}
+.script{font:italic 400 clamp(2.6rem,6vw,4.8rem)/1.05 var(--serif);color:#fff;transform:none}
+.hero h1{font:400 clamp(1.6rem,3vw,2.4rem)/1.15 var(--serif);max-width:none}
+.glass{background:rgba(255,255,255,.25);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-color:rgba(255,255,255,.45);border-radius:18px}
+.glass .n b,.mini b,.stats3 b,.kv b{font-family:var(--serif)}
+.glass .n b{font-size:2rem}
+section{padding-top:80px}
+.shead{text-align:left;max-width:none;margin:0 0 26px;display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap}
+.shead h2{font-size:clamp(2.2rem,4.6vw,3.4rem)}
+.shead p{order:3;flex-basis:100%;margin:6px 0 0}
+.shead::after{font:500 .68rem "Inter",sans-serif;letter-spacing:.07em;color:#222;order:2;white-space:nowrap}
+
+.filters{justify-content:flex-start}
+.filters button{background:#fff;border:1px solid var(--line);font-family:"Inter",sans-serif}
+.filters button[aria-pressed="true"]{background:#111;color:#fff;border-color:#111}
+.card{background:#fff;color:#111;border:1px solid var(--line);border-radius:16px;min-height:380px}
+.card:hover{box-shadow:0 16px 40px rgba(0,0,0,.1)}
+.card .cat{background:#f0f0f0;color:#555}
+.card h3{font-size:2.1rem}
+.card p{color:#666}
+.card .cover{background:linear-gradient(160deg,var(--c1),var(--c2));border-radius:12px}
+.card .cover.wide,.card .cover.plate{background:#f7f7f7;border-radius:12px}
+.mini{border-top-color:#e8e8e8}.mini b{color:#111}.mini span{color:#777}
+.card .go{background:#111;color:#fff}
+.ink{color:#111!important}.ink p{color:#666!important}
+.about{text-align:center;margin:0 auto}.about h2{font-size:clamp(2.2rem,4.6vw,3.4rem)}
+.tags{justify-content:center;max-width:none}.tags span{background:#fff;border:1px solid var(--line);border-radius:8px}
+.skillrows{max-width:900px;margin:0 auto;grid-template-columns:1fr;gap:26px}.skillrows h3{text-align:center;font-size:1.6rem}
+.cta{background:#111;border:0;border-radius:18px;background-image:none;text-align:left}
+.cta h2{margin:0 0 12px;max-width:16ch}.cta p{margin:0 0 24px}.cta .row{justify-content:flex-start}
+.dh,.next{border-radius:18px}
+.stats3 b{color:#fff}.stats3 div{background:rgba(255,255,255,.16)}
+.blk{background:#fff;border:1px solid var(--line);border-radius:16px}
+.blk h2{font-size:2rem}
+.kv div{background:#fafafa}
+.card{position:relative}
+.livebadge{position:absolute;top:22px;right:22px;display:inline-flex;align-items:center;gap:6px;background:#111;color:#fff;border-radius:99px;padding:4px 11px;font-size:.7rem;font-weight:600}
+.livebadge i,.ld{width:7px;height:7px;border-radius:50%;background:#2fdc7e;box-shadow:0 0 0 0 rgba(47,220,126,.7);animation:pulse 1.8s infinite;display:inline-block}
+.livelink{margin:0 0 18px 8px}
+@keyframes pulse{70%{box-shadow:0 0 0 7px rgba(47,220,126,0)}100%{box-shadow:0 0 0 0 rgba(47,220,126,0)}}
+@media(prefers-reduced-motion:reduce){.livebadge i,.ld{animation:none}}
+/* lightened tile colours + centred section heads */
+.card,.next{background:linear-gradient(160deg,color-mix(in srgb,var(--c1) 24%,#fff),color-mix(in srgb,var(--c2) 16%,#fff));border:1px solid color-mix(in srgb,var(--c1) 22%,#fff)}
+.card .cat{background:color-mix(in srgb,var(--c1) 18%,#fff);color:color-mix(in srgb,var(--c1) 70%,#000)}
+.card p{color:#4a4a4a}
+.mini{border-top-color:color-mix(in srgb,var(--c1) 25%,#fff)}
+.mini b{color:color-mix(in srgb,var(--c1) 80%,#000)}.mini span{color:#555}
+.card .go{background:color-mix(in srgb,var(--c1) 85%,#000);color:#fff}
+.next{color:#111}.next small{opacity:.7}
+.shead{flex-direction:column;align-items:center;text-align:center;gap:6px}
+.shead::after{order:-1}
+.shead p{order:3;flex-basis:auto;margin:4px 0 0}
+.filters{justify-content:center}
+.xc{min-height:380px}
+/* ===== landing: warm paper + terracotta, abstract art ===== */
+.hero{background:#f7f5f4;color:#111;border-radius:0 0 28px 28px}
+.hero::before{content:"";position:absolute;inset:0 0 0 52%;height:auto;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 860'%3E%0A%3Cpath d='M120 140 C60 90 240 40 330 90 C420 130 380 230 330 260 C280 300 360 330 340 390 C300 450 140 400 120 330 C100 260 190 220 120 140Z' fill='%23ffffff' opacity='.75'/%3E%0A%3Cpath d='M60 600 C20 540 120 470 250 490 C380 500 400 580 330 640 C260 700 90 680 60 600Z' fill='%23e8e6e4' opacity='.7'/%3E%0A%3Cpath d='M110 740 C100 690 250 650 380 670 C470 690 440 760 360 790 C260 820 120 800 110 740Z' fill='%23ffffff' opacity='.85'/%3E%0A%3Cpath d='M520 240 C560 210 630 220 650 260 C670 360 660 520 640 600 C600 640 560 640 520 620 C510 500 480 300 520 240Z' fill='%23b23a24'/%3E%0A%3Cpath d='M470 400 C520 340 600 380 620 440 C640 520 570 600 500 570 C420 540 420 460 470 400Z' fill='%232b2a2e'/%3E%0A%3Cpath d='M395 120 C400 100 440 100 450 120 C455 150 450 160 420 168 C395 165 390 140 395 120Z' fill='%232b2a2e'/%3E%0A%3Cpath d='M450 610 C490 620 560 660 600 700 C610 720 590 730 570 722 C520 700 470 680 440 650Z' fill='%23c58a2c'/%3E%0A%3Cg fill='none' stroke='%23111' stroke-width='2.2' stroke-linecap='round'%3E%0A%3Cpath d='M338 0 C335 60 330 110 335 150 C340 190 380 180 430 160 C500 130 580 120 590 220 C600 330 560 340 480 400 C420 440 380 420 330 410 C270 400 260 470 300 500 C340 530 400 520 440 500 C500 480 520 520 480 560 C440 600 400 640 360 640 C300 640 260 700 330 740 C400 780 420 790 440 860'/%3E%0A%3Cpath d='M455 140 C500 70 560 70 600 120 C640 170 660 250 650 330 C640 400 560 440 480 440'/%3E%0A%3Cpath d='M300 480 C250 560 330 600 300 640 C280 680 220 650 200 600'/%3E%0A%3C/g%3E%3C/svg%3E") center right/contain no-repeat;opacity:1;-webkit-mask-image:none;mask-image:none}
+.hero .logo{color:#111}
+.pillnav{background:transparent;border:1px solid #222;-webkit-backdrop-filter:none;backdrop-filter:none}
+.pillnav a{color:#111}.pillnav a:hover{background:rgba(0,0,0,.06)}
+.pill{background:transparent;border:1px solid #cfcdcb;color:#111;font-size:.88rem}
+.pill:hover{border-color:#111}
+.pill.y,.hero .circ{background:#b23a24;border-color:#b23a24;color:#fff}.pill.y:hover{background:#8f2c19}
+.hcontent::before{content:"";display:block;width:74px;height:2px;background:#b23a24;margin-bottom:40px}
+.script{color:#111;font-size:clamp(3rem,6.4vw,5.6rem)}
+.hero h1{color:#111;font-size:clamp(1.6rem,3vw,2.6rem)}
+.hero mark{background:#f0d9cf;color:#111;opacity:1}
+.hrow .pill.y::after{content:"→";font-size:1.1em}
+.glass{background:transparent;border:1px solid #cfcdcb;-webkit-backdrop-filter:none;backdrop-filter:none;color:#111;padding:20px 28px;margin-top:34px}
+.glass div.n{border-left-color:#cfcdcb}.glass .n span{color:#555}
+@media(max-width:900px){.hero::before{inset:0;background-position:right -80px bottom;background-size:auto 70%;opacity:.28}.pillnav{display:none}}
+.grid,.grid.two{max-width:920px;margin-left:auto;margin-right:auto}
+/* detail page header: fit in one screen */
+.dh{padding:16px 32px 24px}
+.dh .nav{margin-bottom:18px}
+.dh .logo,.dh .pillnav a{color:#fff}
+.dh .pillnav{border-color:rgba(255,255,255,.6)}.dh .pillnav a:hover{background:rgba(255,255,255,.18)}
+.dh .pill:not(.y){color:#fff;border-color:rgba(255,255,255,.6)}
+.dh .pill.back,.dh .pill.livelink{margin-bottom:10px}
+.dh .pill.back{color:#fff;border-color:rgba(255,255,255,.6)}
+.dh .script{font-size:1.4rem!important;color:#fff;margin:4px 0 0}
+.dh h1{font-size:clamp(2.2rem,4.6vw,3.6rem);max-width:22ch;line-height:1.02}
+.dh .sub{margin:10px 0 12px;font-size:.95rem}
+.meta{margin-bottom:14px}
+.stats3{gap:10px}.stats3 div{padding:10px 16px}.stats3 b{font-size:1.8rem}
+.dlogo{top:96px;width:140px}.dlogo.wide{width:170px}.dlogo.plate{width:200px}
+@media(max-height:760px){.dh h1{font-size:clamp(2rem,4vw,3rem)}.dh .sub{font-size:.88rem}}
+.cta .pill:not(.y){color:#fff;border-color:rgba(255,255,255,.45)}.cta .pill:not(.y):hover{border-color:#fff;background:rgba(255,255,255,.1)}
+@media(max-width:900px){.skillrows{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -202,7 +302,7 @@ var P=[
  {h:"The agent work",p:"I co-built a zero-framework ReAct (Reason + Act) orchestrator with fault-tolerant error handling: exponential backoff, automatic retries on API rate limits and real-time self-correction through feedback loops. During the competition we also found and fixed data anomalies across concurrent PostgreSQL queries and condensed multi-source outputs into summaries the team could act on."},
  {h:"Roadmap",p:"Four phases: data foundation and metric design, an agentic conversational layer (95% accuracy target) with vector search and multi-turn logic, an advanced analytics dashboard, and detailed analysis with trend, anomaly and gap reports. The next layer constrains the model’s outputs, retrains a v2 with a focus on Indic-language content, and moves to MLOps with automated retraining.",kv:[["Multi-language","native support via transcription"],["Cross-platform","Shorts, Reels and TikTok optimised"],["Auto-learning","continuous feedback loops"],["Top risks","clip relevance (high), data quality (medium)"]]}
  ]},
-{id:"aara",c:["#0f9d6a","#053a28"],cat:"AI and data",title:"AARA research agent",
+{id:"aara",live:"https://aara-frontend.vercel.app/",c:["#0f9d6a","#053a28"],cat:"AI and data",title:"AARA research agent",
  desc:"A multi-agent research product from query to cited answer.",
  sub:"Advanced Autonomous Research Agent: I defined the user flow and built the product end to end.",
  meta:["Personal project","Python, LangGraph, LangChain, FastAPI","May 2026"],
@@ -226,20 +326,20 @@ var F="All",app=document.getElementById("app");
 var NAV=[["Experience","#/experience"],["Work","#/work"],["About","#/about"],["Skills","#/skills"],["Contact","#/contact"]];
 function nav(){return '<div class="nav"><a class="logo" href="#/">DHIRENDRA</a><nav class="pillnav" aria-label="Main">'+NAV.map(function(n){return '<a href="'+n[1]+'">'+n[0]+'</a>'}).join("")+'</nav><div class="navr"><a class="pill" href="https://www.linkedin.com/in/dhirendra-kumar-23b4b5318/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a class="pill" href="#/contact">Contact</a><a class="pill y" href="mailto:krdhirendra2006@gmail.com">Email me</a></div></div>'}
 function xcards(){return P.filter(function(p){return p.type=="exp"}).map(function(p){return '<a class="card xc'+(p.ink?' ink':'')+'" style="--c1:'+p.c[0]+';--c2:'+p.c[1]+'" href="#/p/'+p.id+'"><span class="cat">'+p.org+'</span>'+(p.img?'<img class="cover'+(p.wide?' wide':'')+(p.plate?' plate':'')+(p.flat?' flat':'')+'" src="'+p.img+'" alt="">':'')+'<h3>'+p.role+'</h3><p>'+p.xd+'</p><div class="mini">'+p.stats.map(function(s){return '<div><b>'+s[0]+'</b><span>'+s[1]+'</span></div>'}).join("")+'</div><span class="go">View details</span></a>'}).join("")}
-function cards(){return P.filter(function(p){return p.type!="exp"&&(F=="All"||p.cat==F)}).map(function(p){return '<a class="card" style="--c1:'+p.c[0]+';--c2:'+p.c[1]+'" href="#/p/'+p.id+'"><span class="cat">'+p.cat+'</span>'+(p.img?'<img class="cover'+(p.wide?' wide':'')+(p.plate?' plate':'')+(p.flat?' flat':'')+'" src="'+p.img+'" alt="">':'')+'<h3>'+p.title+'</h3><p>'+p.desc+'</p><div class="mini">'+p.stats.map(function(s){return '<div><b>'+s[0]+'</b><span>'+s[1]+'</span></div>'}).join("")+'</div><span class="go">View case</span></a>'}).join("")}
+function cards(){return P.filter(function(p){return p.type!="exp"&&(F=="All"||p.cat==F)}).map(function(p){return '<a class="card" style="--c1:'+p.c[0]+';--c2:'+p.c[1]+'" href="#/p/'+p.id+'"><span class="cat">'+p.cat+'</span>'+(p.live?'<span class="livebadge"><i></i>Live</span>':'')+(p.img?'<img class="cover'+(p.wide?' wide':'')+(p.plate?' plate':'')+(p.flat?' flat':'')+'" src="'+p.img+'" alt="">':'')+'<h3>'+p.title+'</h3><p>'+p.desc+'</p><div class="mini">'+p.stats.map(function(s){return '<div><b>'+s[0]+'</b><span>'+s[1]+'</span></div>'}).join("")+'</div><span class="go">View case</span></a>'}).join("")}
 function home(){
 var cats=["All","Product strategy","AI and data"];
-return '<header class="hero" id="top">'+nav()+'<div class="hcontent"><span class="script">Hi, I’m Dhirendra Kumar</span><h1>I TURN USER PROBLEMS + DATA INTO PRODUCTS THAT SHIP</h1><div class="hrow"><a class="pill y" href="#/work">Explore my work</a></div></div>'+
+return '<header class="hero" id="top">'+nav()+'<div class="hcontent"><span class="script">Hi, I’m Dhirendra Kumar</span><h1>I turn user problems + data into <mark>products that ship</mark></h1><div class="hrow"><a class="pill y" href="#/work">Explore my work</a></div></div>'+
 '<div class="glass"><strong>Open to PM and AI internships</strong><div class="n"><b>5</b><span>projects and internship</span></div><div class="n"><b>12.2M</b><span>users analysed</span></div><div class="n"><b>8.40</b><span>CGPA</span></div></div>'+
 '</header>'+
-'<section id="experience"><div class="shead"><h2>Experience</h2><p>Where I’ve worked and led. Open a tile for the full details.</p></div><div class="grid two">'+xcards()+'</div></section>'+
-'<section id="work"><div class="shead"><h2>Selected work</h2><p>Case studies and projects. Open a tile for the problem, approach, numbers and decisions.</p></div><div class="filters" role="group" aria-label="Filter">'+cats.map(function(c){return '<button data-f="'+c+'" aria-pressed="'+(c==F)+'">'+c+'</button>'}).join("")+'</div><div class="grid" id="grid">'+cards()+'</div></section>'+
-'<section id="about"><div class="about"><div><h2>Why product management</h2><p>I got into product management because I enjoy deciding what should be built and why, not just how. Building AI products, an internship and case competitions taught me to start with user pain, decide with data and measure impact.</p></div></div></section>'+
-'<section id="skills"><div class="shead"><h2>Skills</h2></div><div class="skillrows">'+[["Programming","Python, C++, SQL, HTML/CSS, Streamlit"],["AI and ML","LangGraph, LangChain, RAG, agentic workflows, vector DBs, PyTorch, TensorFlow, scikit-learn, LLMs"],["Backend","FastAPI, API integration, NDJSON/SSE telemetry, Selenium, web scraping, Git/GitHub"],["Product tools","Mixpanel, Excel, Notion, ClickUp, Canva, PowerPoint"]].map(function(r){return '<div><h3>'+r[0]+'</h3><div class="tags">'+r[1].split(", ").map(function(t){return '<span>'+t+'</span>'}).join("")+'</div></div>'}).join("")+'</div></section>'+cta()}
+'<section id="experience"><div class="shead"><h2><mark>Experience</mark></h2><p>Where I’ve worked and led. Open a tile for the full details.</p></div><div class="grid two">'+xcards()+'</div></section>'+
+'<section id="work"><div class="shead"><h2><mark>Selected work</mark></h2><p>Case studies and projects. Open a tile for the problem, approach, numbers and decisions.</p></div><div class="filters" role="group" aria-label="Filter">'+cats.map(function(c){return '<button data-f="'+c+'" aria-pressed="'+(c==F)+'">'+c+'</button>'}).join("")+'</div><div class="grid" id="grid">'+cards()+'</div></section>'+
+'<section id="about"><div class="about"><div><h2><mark>Why product management</mark></h2><p>I got into product management because I enjoy deciding what should be built and why, not just how. Building AI products, an internship and case competitions taught me to start with user pain, decide with data and measure impact.</p></div></div></section>'+
+'<section id="skills"><div class="shead"><h2><mark>Skills &amp; tools</mark></h2></div><div class="skillrows">'+[["Programming","Python, C++, SQL, HTML/CSS, Streamlit"],["AI and ML","LangGraph, LangChain, RAG, agentic workflows, vector DBs, PyTorch, TensorFlow, scikit-learn, LLMs"],["Backend","FastAPI, API integration, NDJSON/SSE telemetry, Selenium, web scraping, Git/GitHub"],["Product tools","Mixpanel, Excel, Notion, ClickUp, Canva, PowerPoint"]].map(function(r){return '<div><h3>'+r[0]+'</h3><div class="tags">'+r[1].split(", ").map(function(t){return '<span>'+t+'</span>'}).join("")+'</div></div>'}).join("")+'</div></section>'+cta()}
 function cta(){return '<div class="cta" id="contact"><h2>Let’s build something people use</h2><p>I’m looking for product and AI internships where I can work from data to decision.</p><div class="row"><a class="pill y" href="mailto:krdhirendra2006@gmail.com">krdhirendra2006@gmail.com</a><a class="pill" href="tel:+916203258998">+91 62032 58998</a><a class="pill" href="https://www.linkedin.com/in/dhirendra-kumar-23b4b5318/" target="_blank" rel="noopener noreferrer">LinkedIn</a></div></div><footer>© 2026 Dhirendra Kumar · IIT Kharagpur</footer>'}
 function detail(id){
 var i=P.findIndex(function(p){return p.id==id});if(i<0)return home();var p=P[i],n=P[(i+1)%P.length];document.title=p.title+" · Dhirendra Kumar";
-return '<header class="dh'+(p.ink?' ink':'')+'" style="--c1:'+p.c[0]+';--c2:'+p.c[1]+'">'+nav()+(p.img?'<img class="dlogo'+(p.wide?' wide':'')+(p.plate?' plate':'')+(p.flat?' flat':'')+'" src="'+p.img+'" alt="'+p.title+' logo">':'')+'<a class="pill back" href="#/work">← All work</a><span class="script" style="font-size:2rem">'+p.cat+'</span><h1>'+p.title+'</h1><p class="sub">'+p.sub+'</p><div class="meta">'+p.meta.map(function(m){return '<span>'+m+'</span>'}).join("")+'</div><div class="stats3">'+p.stats.map(function(s){return '<div><b>'+s[0]+'</b><span>'+s[1]+'</span></div>'}).join("")+'</div></header>'+
+return '<header class="dh'+(p.ink?' ink':'')+'" style="--c1:'+p.c[0]+';--c2:'+p.c[1]+'">'+nav()+(p.img?'<img class="dlogo'+(p.wide?' wide':'')+(p.plate?' plate':'')+(p.flat?' flat':'')+'" src="'+p.img+'" alt="'+p.title+' logo">':'')+'<a class="pill back" href="#/work">← All work</a>'+(p.live?'<a class="pill y livelink" href="'+p.live+'" target="_blank" rel="noopener noreferrer"><i class="ld"></i>Live · Visit site ↗</a>':'')+'<span class="script" style="font-size:2rem">'+p.cat+'</span><h1>'+p.title+'</h1><p class="sub">'+p.sub+'</p><div class="meta">'+p.meta.map(function(m){return '<span>'+m+'</span>'}).join("")+'</div><div class="stats3">'+p.stats.map(function(s){return '<div><b>'+s[0]+'</b><span>'+s[1]+'</span></div>'}).join("")+'</div></header>'+
 '<div class="body">'+p.secs.map(function(s){return '<div class="blk"><h2>'+s.h+'</h2>'+(s.p?'<p>'+s.p+'</p>':'')+(s.items?'<ul>'+s.items.map(function(t){return '<li>'+t+'</li>'}).join("")+'</ul>':'')+(s.kv?'<div class="kv">'+s.kv.map(function(k){return '<div><b>'+k[0]+'</b><span>'+k[1]+'</span></div>'}).join("")+'</div>':'')+'</div>'}).join("")+
 '<a class="next'+(n.ink?' ink':'')+'" style="--c1:'+n.c[0]+';--c2:'+n.c[1]+'" href="#/p/'+n.id+'"><div><small>Next case</small><h3>'+n.title+'</h3></div><span class="circ">→</span></a></div>'+cta()}
 var cur=location.hash||"#/";
